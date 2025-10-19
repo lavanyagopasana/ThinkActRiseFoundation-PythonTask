@@ -1,0 +1,9 @@
+[
+  {
+    "district": "mumbai",
+    "date": "14-10-2025",
+    "pdf_url_source": "https://services.ecourts.gov.in/ecourtindia_v6/?p=cause_list/index",
+    "mock_file": "outputs\\mumbai_causelist_14-10-2025.pdf",
+    "note": "Successful cause list download requires CAPTCHA resolution and state/district form submission."
+  }
+]
